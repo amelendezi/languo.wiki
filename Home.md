@@ -4,6 +4,8 @@ Languo is an app that I am developing to help me improve my language learning. B
 
 The current stage of the app is basic, and while some cool ideas are coming along, the development is still early and mainly focused on getting some basic skills up an running.
 
+For now the wiki will be used to log ideas as they come to mind, or as people suggest them.
+
 ## Ideapad
 
 * Onion Feature: create a term or sentence, then have the app later comeback and ask you to fill more info. That would make the initial filling of the word simple, and have you research more about it later to make it complete. For example the word gender (de/het), other meanings or examples, create flashcards, etc. (status: still an idea)
